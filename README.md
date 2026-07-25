@@ -1,6 +1,6 @@
 # Dailied
 
-Dailied is a free shared daily-challenge app for friends. Everyone gets the same three real-life tasks each Europe/London day: complete them, build a streak, earn points, help defeat the weekly boss, and compare ranks with the group.
+Dailied is a free shared daily challenge app. Everyone gets the same three real-life tasks each Europe/London day: complete them, build a streak, earn points, help defeat the weekly boss, and compare ranks with the group.
 
 **Open Dailied:** <https://cinder7832.github.io/Dailied/>
 
