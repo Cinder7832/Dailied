@@ -2,7 +2,7 @@
 
 Dailied is a free shared daily challenge app. Everyone gets the same three real-life tasks each Europe/London day: complete them, build a streak, earn points, help defeat the weekly boss, and compare ranks with the group.
 
-**Open Dailied:** <https://cinder7832.github.io/Dailied/>
+**Open Dailied on web:** <https://cinder7832.github.io/Dailied/>
 
 This repository contains the generated static site deployed to GitHub Pages. Application source, Supabase migrations, and Edge Functions live in the separate `Cinder7832/Dailied-Code` repository.
 
