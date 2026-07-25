@@ -1,94 +1,98 @@
 # Dailied
 
-**Dailied** is a free app that gives you three random real-life tasks every day. Complete your dailies, build a streak, earn points, help friends with gifts, and rank up.
+Dailied is a free shared daily-challenge app for friends. Everyone gets the same three real-life tasks each Europe/London day: complete them, build a streak, earn points, help defeat the weekly boss, and compare ranks with the group.
 
-**Website:** https://cinder7832.github.io/Dailied/
+**Open Dailied:** <https://cinder7832.github.io/Dailied/>
 
----
+This repository contains the generated static site deployed to GitHub Pages. Application source, Supabase migrations, and Edge Functions live in the separate `Cinder7832/Dailied-Code` repository.
 
-## Features
+## Highlights
 
-### Daily challenges
+### Three shared tasks every day
 
-- **Three shared dailies** — Everyone receives the same three randomly selected tasks each UK calendar day
-- **Real-life activities** — Simple, playful challenges designed to add something different to your day
-- **One-tap completion** — Mark a task as complete and see your score and streak update immediately
-- **Undo completions** — Tap a completed task again before the day ends to reverse it
-- **Daily reset** — New challenges arrive each day based on Europe/London time
-- **Daily reminders** — Choose an optional morning, noon, or evening notification on your device
+- Everyone receives the same three randomly selected active tasks.
+- Each completion earns the points shown on the task.
+- Prior streak days add 1% each, up to a 25% streak bonus.
+- Tap a completed task again before the UK day ends to undo it and reverse its effects.
+- Add an optional note of up to 100 characters when completing a task.
 
-### Score, streaks & saves
+### Photo evidence and participants
 
-- Earn the points shown on each task you complete
-- Build a streak by completing at least one daily each day
-- Receive a streak bonus of 1% per previous streak day, up to a 25% bonus
-- Help defeat **Craig**, the shared weekly boss, because every task-earned point also deals one damage
-- Earn a **streak save** after every seven real completion days in an unbroken streak
-- Use streak saves to protect missed days and keep your visible streak and score multiplier
-- Choose whether to use saves or reset your streak when recovery is needed
+- Complete with or without a photo.
+- Use the camera, choose an image, or drag and drop on supported web browsers.
+- The first evidence image for a completion earns a 10-point bonus.
+- Share evidence with everyone or accepted friends only.
+- Change visibility or remove your image later.
+- See who completed a task, their note, their evidence, and a full point breakdown.
 
-### Weekly Craig boss
+Evidence images are temporary and are cleared after their UK day; completion history and earned points remain.
 
-- Take on a cooperative boss shared by every registered player
-- Craig starts each Europe/London week with 1,000 HP
-- Task-earned points damage Craig without spending or reserving your score
-- Streak bonuses count as damage, while gifts and admin score adjustments do not
-- Undoing a completion restores Craig's HP and can revive him
-- See Craig's remaining HP, group damage, and reset countdown from Tasks
-- Get a one-time in-app result popup when Craig is defeated or survives the previous week
+### Streaks, saves, and Craig
 
-### History & ranks
+- Complete at least one task each day to maintain your streak.
+- Earn a streak save after every seven real completion days in an unbroken streak.
+- Use saves to protect missed days and preserve your visible streak and multiplier.
+- Every task-earned point also deals one damage to Craig, the shared 1,000 HP weekly boss.
+- Streak and evidence bonuses count as damage; gifts do not.
+- Undoing a task restores Craig's HP and can revive him.
 
-- **Task history** — Browse every daily you have completed, grouped by day
-- Search your completed tasks and sort them from newest or oldest
-- See missed days that were protected by streak saves
-- **Leaderboards** — Compare daily, weekly, and all-time scores
-- View player profile pictures, streaks, scores, names, usernames, and bios from the ranks
-- Gifts never affect earned score or leaderboard position, keeping rankings fair
+### History and ranks
 
-### Comments & community
+- Browse scheduled completed and missed tasks by day.
+- Search, sort newest/oldest, and filter completed or missed entries.
+- See protected missed days, completion notes, participant evidence, and point breakdowns.
+- Compare daily, weekly, and all-time task-earned score.
+- Gifts never change earned score or leaderboard position.
 
-- Open a shared comment thread for any daily task
-- Reply to other players in one-level conversations
-- Like or dislike comments
-- Edit or delete your own comments
-- See player names, usernames, profile pictures, timestamps, and edited labels
+### Friends, gifts, and comments
 
-### Gifts
+- Search players and send friend requests.
+- Friend relationships and profiles are shared with Breeze Client.
+- Use a combined inbox for incoming friend and gift requests.
+- Gift settled points or streak saves; accept, reject, or cancel pending requests.
+- Pending gifts reserve the sender's balance and expire after seven UK days.
+- Comment on each task, reply one level deep, vote, and edit or delete your own comments.
 
-- Search for other Dailied players
-- Send settled points or streak saves to a friend
-- Accept or reject incoming gift requests
-- Cancel a pending gift before the receiver responds
-- Pending point gifts reserve their amount and expire after seven UK days if unanswered
-- Search and filter your incoming and outgoing gift history
+### Account and personalization
 
-### Account & Breeze connection
+- Sign in with email/password or Google through Supabase Auth.
+- Use the same account and shared profile as Breeze Client.
+- Edit your display name, profile picture, bio, and bio alignment.
+- Recover, create, or change a password.
+- Choose system, light, or dark appearance.
+- Enable optional opening notes and reopen the app guide at any time.
 
-- Sign in with email and password or Google
-- Use the same account and shared profile as **Breeze Client**
-- Create a new account with a display name or reuse an existing Breeze account
-- Edit your shared display name, profile picture, and bio from Dailied
-- Change your password, request a password-reset email, or sign out
-- Follow a first-time guide explaining dailies, scoring, streaks, gifts, saves, history, and ranks
+### Notifications and updates
 
-### Personalization
+- Choose morning, midday, or evening daily reminders.
+- Control alerts for Craig, gift requests, friend requests, and Android updates.
+- Supported browsers can receive closed-site push notifications after permission is granted.
+- Installed Android builds can check GitHub Releases for signed APK updates and changelogs.
 
-- Choose between **system**, **light**, and **dark** themes
-- Enjoy a calm, warm, editorial design with subtle animations
-- Reopen the **How Dailied works** guide at any time from your profile
+### Discord Activity
 
-### Admin tools
+Dailied can run inside Discord and supports:
 
-- Admin-only task management hidden from regular users
-- Create reusable tasks with descriptions and custom point values
-- Search, edit, enable, disable, or remove unused tasks from the task library
-- Dailied automatically selects three active tasks for everyone each day
-- Change Craig's maximum HP for the current UK week while keeping existing group damage
-- Reset a player's Dailied score, streak, and history when required
+- `/dailied play`
+- `/dailied today`
+- `/dailied leaderboard`
 
----
+Daily Discord posts are synchronized from the same Supabase task and scoring state used by the app.
+
+## Install the PWA
+
+- **iPhone/iPad:** open the site in Safari, tap Share, then **Add to Home Screen**.
+- **Android:** use the browser's **Install app** or **Add to Home screen** action.
+- **Desktop:** use the install button offered by a compatible browser.
+
+Dailied needs a network connection for sign-in and current app data. Its service worker handles push notifications; it is not an offline data cache.
+
+## Deployment repository
+
+The root files in this repository are produced by the Expo web build in `Dailied-Code`. The Pages workflow at `.github/workflows/pages.yml` uploads this repository root whenever `main` is pushed or the workflow is run manually.
+
+Do not edit generated `_expo/` JavaScript bundles directly. Product changes belong in the source repository and should be rebuilt, tested, then synchronized here.
 
 ## License
 
-© 2026 Devanand Asai. All rights reserved.
+Copyright 2026 Devanand Asai. All rights reserved.
