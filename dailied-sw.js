@@ -28,7 +28,7 @@ self.addEventListener('notificationclick', (event) => {
   event.waitUntil((async () => {
     const windows = await clients.matchAll({ type: 'window', includeUncontrolled: true });
     for (const client of windows) {
-      if (client.url.startsWith(self.location.origin) && 'focus' in client) {
+      if (client.url.startsWith(self.registration.scope) && 'focus' in client) {
         await client.focus();
         client.postMessage({ type: 'dailied-web-push-open', url: targetUrl });
         return;
