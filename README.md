@@ -57,8 +57,10 @@ Evidence images are temporary and are cleared after their UK day; completion his
 
 - Sign in with email/password or Google through Supabase Auth.
 - Use the same account and shared profile as Breeze Client.
-- Edit your display name, profile picture, bio, and bio alignment.
+- Edit your display name, profile picture (including animated GIFs, up to 5 MB), bio, and bio alignment.
 - Recover, create, or change a password.
+- Search GIPHY and KLIPY for a GIF profile picture.
+- Permanently delete your account from Settings > Account.
 - Choose system, light, or dark appearance.
 - Enable optional opening notes and reopen the app guide at any time.
 
